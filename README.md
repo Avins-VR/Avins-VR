@@ -206,6 +206,16 @@ An **AI-powered educational learning platform** that transforms YouTube lectures
 
 ---
 
+**UI/UX Design Intern @ Srishti Innovative**  
+📅 Dec 2024 – Dec 2024  
+
+- Designed clean and user-friendly interfaces using **Figma**
+- Created **wireframes** and **interactive prototypes**
+- Focused on **usability, visual hierarchy, and design consistency**
+- Gained hands-on experience with **real-world UI/UX design workflows**
+
+---
+
 ## 🎓 Certifications  
 
 - Oracle (OCI) – AI Foundations  
