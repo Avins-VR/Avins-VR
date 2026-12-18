@@ -108,13 +108,13 @@
 - Scikit-Learn
 - Open CV 
 - TensorFlow  
-- Git, GitHub & GitLab  
+- Git, GitHub & GitLab
+- DVC
 - VS Code
 - Streamlit
 - Kaggle
 - Roboflow
 - Seaborn
-- AWS
 
 ### 🔹 Development  
 - HTML
